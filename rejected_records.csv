@@ -1,0 +1,41 @@
+EmployeeID,FullName,Email,Gender,Age,Department,JobTitle,City,HireDate,TerminationDate,EmploymentStatus,AnnualSalary,PerformanceRating,TrainingHours,ManagerID,LastPromotionYear,RejectReason
+E1375,Isha Pillai,,Female,26,Operations,Operations Manager,Mumbai,08/01/2010,,Active,481000,5,58,E1060,2017.0,Exact duplicate row
+E1373,Nikhil Patel,nikhil.patel372@company.com,Male,,Sales,Sales Executive,Delhi,11/05/2017,,Active,"937,000 INR",4,78,E1011,2021.0,Exact duplicate row
+E1815,Sanjay Iyer,sanjay.iyer814@company.com,Female,25,HR,HR Manager,Bengaluru,09/24/2023,,Active,,3,10,E1016,2012.0,Exact duplicate row
+E1174,Nikhil Kumar,nikhil.kumar173@company.com,Female,50,Marketing,Brand Manager,Chennai,"March 31, 2009",,Active,958000,4,39,E1047,,Exact duplicate row
+E1957,Suresh Chopra,suresh.chopra956@company.com,Male,48,Engineering,QA Analyst,Hyderabad,06/06/2023,,Active,"₹1,448,000",5,38,E1054,2014.0,Exact duplicate row
+E1758,Sanjay Gupta,sanjay.gupta757@company.com,Male,55,Marketing,Marketing Executive,Pune,16-Dec-2018,,Active,,2,76,,2013.0,Exact duplicate row
+E1608,Rohan Joshi,rohan.joshi607@company.com,Male,30,Marketing,Brand Manager,Chennai,2012-09-27,03/28/2016,Resigned,"Rs. 947,000",3,11,E1026,2015.0,Exact duplicate row
+E1945,Kavya Menon,kavya.menon944@company.com,Female,28,HR,HR Manager,Hyderabad,13-Mar-2024,,Active,"₹979,000",3,61,E1045,2013.0,Exact duplicate row
+E1846,Sanjay Kumar,sanjay.kumar845@company.com,Male,42,Marketing,Brand Manager,Hyderabad,08/07/2015,,Active,"592,000 INR",3,6,E1052,2025.0,Exact duplicate row
+E1012,Karthik Reddy,karthik.reddy11@company.com,Female,41,Engineering,Senior Engineer,Delhi,31/02/2015,,Active,"₹2,125,000",5,0,E1039,2016.0,Exact duplicate row
+E1358,Nikhil Pillai,nikhil.pillai357@company.com,Male,53,HR,Recruiter,Bengaluru,"October 24, 2018",2019-03-20,Resigned,"₹545,000",3,35,E1014,2013.0,Exact duplicate row
+E1278,Arjun Iyer,arjun.iyer277@company.com,Female,41,Engineering,Senior Engineer,Mumbai,11/30/2016,,Active,2016000,3,57,E1003,2015.0,Exact duplicate row
+E1140,Rahul Gupta,rahul.gupta139@company.com,Female,42,Operations,Operations Manager,Bengaluru,12/23/2022,,Active,"869,000 INR",5,22,E1051,2016.0,Exact duplicate row
+E1983,Vikram Reddy,vikram.reddy982@company.com,Female,35,Sales,Sales Executive,Mumbai,18/01/2010,01/08/2012,Resigned,"₹439,000",5,17,,2023.0,Exact duplicate row
+E1393,Pooja Gupta,pooja.gupta392@company.com,Male,28,Finance,Accountant,Hyderabad,"February 21, 2010",,Active,1052000,5,13,E1017,2020.0,Exact duplicate row
+E1450,Manoj Patel,manoj.patel449@company.com,Male,25,Operations,Operations Associate,Bengaluru,05/30/2017,,Active,"₹1,068,000",1,32,E1001,2018.0,Exact duplicate row
+E1375,Isha Pillai,,Female,26,Operations,Operations Manager,Mumbai,08/01/2010,,Active,481000,5,58,E1060,2017.0,Exact duplicate row
+E1566,Sneha Joshi,sneha.joshi565@company.com,Male,31,HR,HR Manager,Delhi,"October 16, 2014",,Active,"Rs. 1,002,000",4,25,E1019,2021.0,Exact duplicate row
+E1768,Isha Gupta,isha.gupta767@company.com,Female,33,Finance,Financial Analyst,Delhi,09/28/2015,,Active,596000,1,65,E1046,2013.0,Exact duplicate row
+E1660,Arjun Nair,arjun.nair659@company.com,Female,38,HR,Recruiter,Bengaluru,11/18/2024,,Active,"₹740,000",,2,E1059,2022.0,Exact duplicate row
+E1465,Rohan Reddy,rohan.reddy464@company.com,Male,52,HR,HR Manager,Pune,05/06/2024,30-Nov-2026,Resigned,"₹1,193,000",3,4,E1030,2017.0,Exact duplicate row
+E1760,Lakshmi Chopra,lakshmi.chopra759@company.com,Male,41,Marketing,Marketing Executive,Mumbai,26-Feb-2016,28-May-2018,Terminated,446000,5,37,E1043,2019.0,Exact duplicate row
+E1096,Manoj Iyer,manoj.iyer95@company.com,Male,28,Finance,Financial Analyst,Delhi,30/12/2018,,Active,"Rs. 620,000",2,79,E1041,2020.0,Exact duplicate row
+E1731,Anita Mehta,anita.mehta730@company.com,Female,47,Sales,Sales Executive,Chennai,"September 05, 2023",,Active,,4,67,E1027,2021.0,Exact duplicate row
+E1122,Kavya Chopra,kavya.chopra121@company.com,Female,41,Sales,Account Manager,Mumbai,07/09/2018,08/01/2021,Resigned,"₹1,244,000",3,53,E1011,2024.0,Exact duplicate row
+E1231,Pooja Joshi,pooja.joshi230@company.com,Female,57,HR,HR Manager,Chennai,2020-12-17,,Active,"₹389,000",3,58,E1002,2012.0,Exact duplicate row
+E1401,Priya Gupta,priya.gupta400@company.com,Male,34,Finance,Accountant,Chennai,11-Mar-2015,,Active,"Rs. 774,000",2,,E1047,,Exact duplicate row
+E1842,Sneha Iyer,sneha.iyer841@company.com,Male,28,Operations,Logistics Coordinator,Hyderabad,2009-12-18,,Active,382000,4,79,E1060,2019.0,Exact duplicate row
+E1618,Vikram Sharma,vikram.sharma617@company.com,Male,47,Operations,Operations Associate,Chennai,2014-10-15,,Active,"₹856,000",2,3,E1014,2018.0,Exact duplicate row
+E1627,Meera Iyer,meera.iyer626@company.com,Male,43,Engineering,Tech Lead,Mumbai,28/08/2017,,Active,2189000,4,5,E1050,2025.0,Exact duplicate row
+E1121,Lakshmi Singh,lakshmi.singh120@company.com,Male,32,Operations,Operations Manager,Delhi,"March 04, 2024",,Active,"₹527,000",4,57,E1015,2019.0,Exact duplicate row
+E1192,Manoj Singh,manoj.singh191@company.com,Male,31,Operations,Logistics Coordinator,Pune,"March 15, 2008",,Active,833000,3,61,E1043,2018.0,Exact duplicate row
+E1545,Divya Mehta,divya.mehta544@company.com,Female,40,Finance,Financial Analyst,Delhi,31/02/2015,,Active,"₹1,300,000",3,0,E1010,2015.0,Exact duplicate row
+E1643,Vikram Menon,vikram.menon642@company.com,Female,48,,Accountant,Pune,27/08/2011,,Active,1040000,9,27,E1030,2018.0,Exact duplicate row
+E1219,Manoj Das,manoj.das218@company.com,Male,29,Finance,Finance Manager,Pune,10/21/2015,,Active,"₹1,370,000",5,75,E1006,2021.0,Exact duplicate row
+E1956,Rahul Gupta,rahul.gupta955@company.com,Male,30,HR,HR Executive,Hyderabad,14/06/2012,,Active,407000,3,26,E1046,2013.0,Exact duplicate row
+E1773,Nikhil Chopra,nikhil.chopra772@company.com,Male,56,Operations,Logistics Coordinator,Hyderabad,2024-10-24,,Active,1071000,4,67,E1058,2014.0,Exact duplicate row
+E1026,Nikhil Sharma,nikhil.sharma25@company.com,Female,56,Finance,Finance Manager,Chennai,12/10/2023,,Active,"₹1,529,000",2,14,E1057,2012.0,Exact duplicate row
+E1418,Deepa Menon,deepa.menon417@company.com,Female,43,Marketing,Content Strategist,Delhi,30/09/2022,,Active,1391000,3,47,E1027,2023.0,Exact duplicate row
+E1420,Nikhil Reddy,nikhil.reddy419@company.com,Female,24,Engineering,Software Engineer,Mumbai,"May 19, 2014",,Active,"2,175,000 INR",3,40,E1002,2023.0,Exact duplicate row

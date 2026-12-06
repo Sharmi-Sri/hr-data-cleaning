@@ -1,0 +1,138 @@
+{
+  "rows_raw": 1040,
+  "cols_raw": 16,
+  "missing_before": {
+    "EmployeeID": 0,
+    "FullName": 0,
+    "Email": 22,
+    "Gender": 10,
+    "Age": 21,
+    "Department": 11,
+    "JobTitle": 0,
+    "City": 0,
+    "HireDate": 0,
+    "TerminationDate": 864,
+    "EmploymentStatus": 0,
+    "AnnualSalary": 43,
+    "PerformanceRating": 61,
+    "TrainingHours": 31,
+    "ManagerID": 32,
+    "LastPromotionYear": 72
+  },
+  "exact_duplicates_removed": 40,
+  "id_duplicates_removed": 0,
+  "rows_after_dedup": 1000,
+  "HireDate_unparseable": 4,
+  "TerminationDate_unparseable": 0,
+  "invalid_values_nullified": {
+    "Age outside 18-70": 8,
+    "Salary <= 0": 6,
+    "Rating outside 1-5": 7,
+    "Negative training hours": 5,
+    "Hire date in the future": 5,
+    "Termination before hire": 5,
+    "Malformed email": 5,
+    "Salary extreme outlier (> Q3 + 3*IQR)": 6
+  },
+  "status_date_conflicts_fixed": 0,
+  "rows_clean": 1000,
+  "cols_clean": 21,
+  "missing_after": {
+    "Email": 25,
+    "HireDate": 9,
+    "TerminationDate": 835,
+    "PerformanceRating": 67,
+    "ManagerID": 30,
+    "LastPromotionYear": 70,
+    "TenureYears": 9
+  },
+  "summary_numeric": {
+    "Age": {
+      "count": 1000.0,
+      "mean": 40.13,
+      "std": 10.41,
+      "min": 22.0,
+      "25%": 31.0,
+      "50%": 40.0,
+      "75%": 49.0,
+      "max": 58.0
+    },
+    "AnnualSalary": {
+      "count": 1000.0,
+      "mean": 966678.5,
+      "std": 405507.03,
+      "min": 314000.0,
+      "25%": 668000.0,
+      "50%": 902000.0,
+      "75%": 1213500.0,
+      "max": 2192000.0
+    },
+    "PerformanceRating": {
+      "count": 933.0,
+      "mean": 3.17,
+      "std": 0.95,
+      "min": 1.0,
+      "25%": 3.0,
+      "50%": 3.0,
+      "75%": 4.0,
+      "max": 5.0
+    },
+    "TrainingHours": {
+      "count": 1000.0,
+      "mean": 39.91,
+      "std": 23.0,
+      "min": 0.0,
+      "25%": 19.0,
+      "50%": 40.0,
+      "75%": 59.0,
+      "max": 80.0
+    },
+    "TenureYears": {
+      "count": 991.0,
+      "mean": 9.17,
+      "std": 5.21,
+      "min": 0.08,
+      "25%": 4.56,
+      "50%": 8.55,
+      "75%": 13.43,
+      "max": 18.92
+    }
+  },
+  "dept_counts": {
+    "Operations": 184,
+    "Engineering": 176,
+    "Finance": 171,
+    "HR": 163,
+    "Sales": 157,
+    "Marketing": 139,
+    "Unknown": 10
+  },
+  "status_counts": {
+    "Active": 830,
+    "Resigned": 134,
+    "Terminated": 36
+  },
+  "gender_counts": {
+    "Male": 503,
+    "Female": 487,
+    "Not Specified": 10
+  },
+  "median_salary_by_dept": {
+    "Engineering": 1456500,
+    "Finance": 1025000,
+    "HR": 756500,
+    "Marketing": 923000,
+    "Operations": 699000,
+    "Sales": 937000,
+    "Unknown": 823000
+  },
+  "avg_rating_by_dept": {
+    "Engineering": 3.15,
+    "Finance": 2.99,
+    "HR": 3.3,
+    "Marketing": 3.16,
+    "Operations": 3.21,
+    "Sales": 3.24,
+    "Unknown": 3.25
+  }
+}
